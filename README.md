@@ -80,4 +80,4 @@ Displays
 
 ## Author
 
-Shiva Kumar# Smart-Learning-Dashboard
+Parameshwar# Smart-Learning-Dashboard
